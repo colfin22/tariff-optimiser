@@ -13,6 +13,13 @@ export credit, standing charges and time-of-use bands (day/night/peak/EV/free wi
 no gas usage data or gas rate model, and suppliers' rate pages don't publish band time windows
 for any plan, so a dual-fuel tariff can't be costed here even for its electricity portion.
 
+**Dynamic (wholesale-linked) plans aren't supported either** — e.g. Electric Ireland Dynamic
+Price Plan, Bord Gáis Energy Smart Dynamic, Energia Smart Track. Their price moves with the
+wholesale market, while the app costs fixed rates. The single figures published for them are
+not what you'd actually pay, and costing them as fixed rates would rank them far below every
+real plan. The weekly scrape still flags them as untracked; dismiss the notice on the Plans page
+and it stays quiet.
+
 Comparison sites take your annual kWh and apply a "typical" usage profile. But with a smart
 meter, solar panels, and time-of-use tariffs, **when** you use electricity matters more than
 how much — a plan with a cheap night rate is brilliant for one house and useless for the
